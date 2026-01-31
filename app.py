@@ -7,7 +7,7 @@ data = []
 
 WINDOW_SIZE = 10
 Z_THRESHOLD = 2.5
-POWERBI_URL = "PASTE_YOUR_CLEAN_POWER_BI_PUSH_URL"
+POWERBI_URL = "https://api.powerbi.com/beta/950af411-a869-4fdb-be85-926dbabe3c4f/datasets/20b85b79-de99-43b4-b13e-bd7804963362/rows?&key=yB3EBLi%2BiYF2DSi13XaQ1sFpL%2FjZpOQApeIoMchakmT5YVUcU053vnpY8dL2Yxtezt27HyrzAOmtROGaKtjZjQ%3D%3D"
 
 last_pushed_minute = None
 
